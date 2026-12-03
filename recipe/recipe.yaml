@@ -57,6 +57,7 @@ requirements:
     - youtube-transcript-api >=1.0.0
     - azure-ai-documentintelligence
     - azure-identity
+    - portalocker >=1.0
   run_constraints:
     # The rest of the [all] extra, kept opt-in because installing it would restrict
     # markitdown itself:
