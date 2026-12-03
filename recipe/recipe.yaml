@@ -3,7 +3,7 @@ schema_version: 1
 
 context:
   name: markitdown
-  version: "0.1.8"
+  version: "0.1.10"
   python_min: '3.10'
   python_max: '4.0'
 
@@ -13,7 +13,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/markitdown-${{ version }}.tar.gz
-  sha256: 17188ad827ea79fc264c7b1ca8cf5a242a16278d84cc32f2edc475dbe92812ed
+  sha256: 2af6250d8d3abc481523575902fb56e44cebf304c985c714e0775c85835a565f
 
 build:
   number: 0
